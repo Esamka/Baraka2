@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البركة للتأمين</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="https://www.baraka.ps/uploads/Setting/871651693905809.webp" alt="لوجو البركة" />
+        </div>
+        <nav class="nav">  
+            <ul class="nav-list">
+                <li><a href="#">الرئيسية</a></li>
+                <li class="about-baraka">
+                    <a href="#">عن البركة <i class="fas fa-angle-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">لمحة عن الشركة</a></li>
+                        <li><a href="#">المهمة والرؤيا</a></li>
+                        <li><a href="#">كلمة رئيس مجلس الإدارة</a></li>
+                        <li><a href="#">كلمة المدير العام</a></li>
+                        <li><a href="#">مجلس الإدارة</a></li>
+                        <li><a href="#">لجنة الرقابة الشرعية</a></li>
+                        <li><a href="#">الفريق الإداري</a></li>
+                        <li><a href="#">حوكمة الشركات</a></li>
+                        <li><a href="#">التقارير المالية</a></li>
+                        <li><a href="#">الجوائز والإنجازات</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">الحملات والعروض</a></li>
+                <li><a href="#">محققي الحوادث</a></li>
+                <li class="media-center">
+                    <a href="#">المركز الإعلامي <i class="fas fa-angle-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">الأخبار</a></li>
+                        <li><a href="#">ألبوم الصور</a></li>
+                        <li><a href="#">الفيديو</a></li>
+                        <li><a href="#">الحقيبة الإعلامية</a></li>
+                        <li><a href="#">المسؤولية الاجتماعية</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">الفروع</a></li>
+                <li class="join-us">
+                    <a href="#">انضم إلينا <i class="fas fa-angle-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">الانضمام إلى فريق الشركة</a></li>
+                        <li><a href="#">الانضمام إلى فريق المنتجين</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="hamburger-menu" aria-label="قائمة التنقل" aria-expanded="false" role="button" tabindex="0">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <div class="header-spacer"></div>
+
+    <div class="main-box">
+        <img src="../Baraka/imgs/pngtree-plant-shadow-background-with-violet-color-picture-image_1255391.jpg" alt="وصف الصورة" class="main-image">
+        <div class="box-content">
+            <h1>الانضمام إلى فريق المنتجين</h1>
+            <div class="breadcrumbs">
+                <a href="https://www.baraka.ps/" class="breadcrumb-home"> الرئيسية </a>
+                <span> / الانضمام إلى فريق المنتجين </span>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-form-container">
+        <div class="form-card">
+            <form id="producer-form">
+                <p class="form-description">
+                    لإرسال طلب انضمام لفريق المنتجين الرجاء تعبئة البيانات التالية
+                </p>
+
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <i class="fa-solid fa-circle-user cs-accent_color"></i> البيانات <span class="accent-color">الشخصية</span>
+                    </h2>
+                    <div class="input-group">
+                        <input type="text" id="full-name" name="full-name" placeholder="الاسم رباعي *" required>
+                        <i class="fa-solid fa-id-card cs-accent_color"></i>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <i class="fa-solid fa-address-book cs-accent_color"></i> معلومات <span class="accent-color"> العنوان والاتصال</span>
+                    </h2>
+                    <div class="input-group">
+                        <input type="tel" id="phone-number" name="phone-number" placeholder=" رقم الهاتف الخلوي*" required>
+                        <i class="fa-solid fa-mobile-screen-button cs-accent_color"></i>
+                    </div>
+                    <div class="input-group">
+                        <select id="address" name="address" required>
+                            <option value="" disabled selected hidden>مكان الإقامة *</option>
+                            <option value="أريحا">أريحا</option>
+                            <option value="الخليل">الخليل</option>
+                            <option value="القدس">القدس</option>
+                            <option value="بيت لحم">بيت لحم</option>
+                            <option value="سلفيت">سلفيت</option>
+                            <option value="طولكرم">طولكرم</option>
+                            <option value="قلقيلية">قلقيلية</option>
+                            <option value="نابلس">نابلس</option>
+                        </select>
+                        <i class="fas fa-angle-down cs-accent_color"></i>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <i class="fa-solid fa-address-book cs-accent_color"></i>البيانات <span class="accent-color">التعليمية والمهنية</span>
+                    </h2>
+                    <div class="input-group">
+                        <input type="text" id="experience" name="experience" placeholder="عدد سنوات الخبرة *" required>
+                        <i class="fa-solid fa-id-card cs-accent_color"></i>
+                    </div>
+                </div>
+                <div class="file-upload-container">
+                    <label for="cv-upload" class="upload-area">
+                        <span class="placeholder-text">الرجاء إرفاق السيرة الذاتية</span>
+                        <span class="file-name"></span>
+                        <span class="upload-button">إرفاق</span>
+                    </label>
+                    <input type="file" id="cv-upload" name="cv-upload" accept=".pdf,.doc,.docx" required>
+                </div>
+
+                <hr>
+
+                <button type="submit" class="submit-button">إرسال الطلب</button>
+                <div id="form-message" role="alert" aria-live="polite"></div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <!-- شعار الشركة -->
+            <div class="footer-logo-box">
+            <img src="https://www.baraka.ps/uploads/Setting/871651693905809.webp" alt="شعار البركة" class="footer-logo" />
+            <span class="footer-mobile-title">البركة موبايل</span>
+            </div>
+
+            <!-- أيقونات التطبيقات -->
+            <div class="footer-apps">
+            <a href="https://apps.apple.com/app/id123456789" class="app-btn appstore-btn" target="_blank">
+                <span>App Store</span>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.fis.barakainsurancemobile&pli=1" class="app-btn googleplay-btn" target="_blank">
+                <span>Google Play</span>
+            </a>
+            </div>
+
+            <!-- نشرة البركة -->
+            <div class="footer-newsletter">
+            <h3 class="footer-title">نشرة البركة</h3>
+            <p class="footer-desc">
+                ابقَ على اطلاع وتواصل دائم مع البركة تأمين من خلال الاشتراك في القائمة البريدية الخاصة بنشرة البركة
+            </p>
+            </div>
+        </div>
+
+        <div class="footer-social">
+            <a href="#" class="footer-social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-icon"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="footer-social-icon"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="footer-social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="footer-social-icon"><i class="fab fa-facebook"></i></a>
+        </div>
+
+        <div class="footer-bottom">
+            <a href="https://www.baraka.ps/join-us/producers" class="footer-link">الشروط والأحكام والخصوصية</a>
+            <span class="footer-rights">All Rights Reserved - Al Baraka Insurance Company © 2025 Developed by FIS</span>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
